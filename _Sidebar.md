@@ -1,4 +1,4 @@
-# Home
+# Nagigation Menu
 * Data Validation
   * [Checks in perform check menu][performCheckMenu]
   * [Checks performed by clicking on validate button when editing a site][checksValidateButton]
