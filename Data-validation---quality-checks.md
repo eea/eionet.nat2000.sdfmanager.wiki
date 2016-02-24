@@ -20,6 +20,7 @@
   * In Emerald mode:
     * Checks if respondent address is missing
   * Checks if site type is present.
+  
 ###### Checks Site classification dates
   * In Natura2000 mode:
     * If type = A
@@ -33,6 +34,7 @@
     * Checks the chronological order of site ASCI dates in Identification section
   * Checks if site regions are missing
   * Checks if site biogeographical regions are missing
+  
 ###### Habitat checks  
   * If there are habitats defined, for each Habitat
     * Checks if the habitat code is missing
