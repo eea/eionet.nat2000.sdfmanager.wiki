@@ -56,12 +56,12 @@
   * If there are other species defined, for each other species
     * Checks if group for the other species is missing
     * Checks if scientific name for other species is missing
-  * ####### Other Generic checks
+  * **Other Generic checks**
   * Checks if habitats **and** species are missing
   * If Natura2000 mode:
     * If site type = "A" or type = "C"
       * Checks If species group is other than "B"
-  * ###### Checks on Description tab
+  * **Checks on Description tab**
   * Checks if Impacts are missing
   * If site Impacts are defined
     * For each impact
@@ -69,11 +69,11 @@
       * Checks if impact rank is missing
       * Checks if impact occurrence is missing
     * Checks if there isn't any positive or negative impact
-  * ###### Checks on Protection tab
+  * **Checks on Protection tab**
   * If site relations are defined, for each relation
     * Checks if relation site name is missing
     * Checks if relation type is missing
-  * ###### Checks on Management tab
+  * **Checks on Management tab**
   * Checks if management section is defined
   * If site management is defined
     * For each body
@@ -82,6 +82,6 @@
         * Checks if body admin unit is missing
     * If management status = "Y"
       * Checks if management plans is missing
-  * ###### Checks Map section
+  * **Checks Map section**
   * Checks if Site map section is missing
   
