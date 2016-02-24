@@ -103,6 +103,7 @@
     * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
   * If new MDB is selected
     * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+    
 ##### Checks performed when trying to export files
   * If XML radio button is selected
     * (TODO: PROCESS NOT CURRENTLY WORKING)
