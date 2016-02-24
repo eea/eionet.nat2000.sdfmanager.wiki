@@ -1,6 +1,6 @@
 ##### This section is used to document the validation and quality checks that are present in SDF manager tool.
 
-###### Checks in Perform Checks menu
+##### Checks in Perform Checks menu
   * Find sites that include species with unknown name
   * Find sites that include species with unknown code
   * Find sites that include birds with unknown name
@@ -11,7 +11,7 @@
   * Find sites that include unknown habitat classes
   * Find sites that include unknown NUTS regions
 
-###### Checks performed by clicking on validate button when editing a site
+##### Checks performed by clicking on validate button when editing a site
   * Checks if site compilation date is missing
     * If site compilation is not missing, checks if compilation date is after update date
   * In Natura2000 mode:
@@ -20,7 +20,7 @@
   * In Emerald mode:
     * Checks if respondent address is missing
   * Checks if site type is present.
-  * ####### Checks Site classification dates
+###### Checks Site classification dates
   * In Natura2000 mode:
     * If type = A
       * Checks if date classificated as SPA in Identification section is present
@@ -33,7 +33,7 @@
     * Checks the chronological order of site ASCI dates in Identification section
   * Checks if site regions are missing
   * Checks if site biogeographical regions are missing
-  * ####### Habitat checks  
+###### Habitat checks  
   * If there are habitats defined, for each Habitat
     * Checks if the habitat code is missing
     * Checks if the habitat representativity is missing
@@ -42,7 +42,8 @@
       * Checks if relative surface is missing
       * Checks if conservation of the habitat is missing
       * Checks if global of the habitat is missing
-  * ####### Species checks  
+      
+###### Species checks  
   * If there are species defined, for each species
     * If Natura2000 mode:      
         * Checks if species group is missing
@@ -52,16 +53,19 @@
       * Checks if species conservation is missing
       * Checks if species isolation is missing
       * Checks if species Global is missing
-  * ####### Other species checks  
+      
+###### Other species checks  
   * If there are other species defined, for each other species
     * Checks if group for the other species is missing
     * Checks if scientific name for other species is missing
-  * **Other Generic checks**
+    
+###### Other Generic checks
   * Checks if habitats **and** species are missing
   * If Natura2000 mode:
     * If site type = "A" or type = "C"
       * Checks If species group is other than "B"
-  * **Checks on Description tab**
+      
+###### Checks on Description tab
   * Checks if Impacts are missing
   * If site Impacts are defined
     * For each impact
@@ -69,11 +73,13 @@
       * Checks if impact rank is missing
       * Checks if impact occurrence is missing
     * Checks if there isn't any positive or negative impact
-  * **Checks on Protection tab**
+    
+###### Checks on Protection tab
   * If site relations are defined, for each relation
     * Checks if relation site name is missing
     * Checks if relation type is missing
-  * **Checks on Management tab**
+    
+###### Checks on Management tab
   * Checks if management section is defined
   * If site management is defined
     * For each body
@@ -82,6 +88,7 @@
         * Checks if body admin unit is missing
     * If management status = "Y"
       * Checks if management plans is missing
-  * **Checks Map section**
+      
+###### Checks Map section
   * Checks if Site map section is missing
   
