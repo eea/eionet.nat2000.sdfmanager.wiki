@@ -92,3 +92,19 @@
 ###### Checks Map section
   * Checks if Site map section is missing
   
+##### Checks performed when trying to import files
+  * If XML radio button is selected
+    * Checks if the file is an XML file
+    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+  * If old MDB is selected
+    * Checks if any tables is missing from the selected database
+    * Checks if the specific site is missing from database (TODO: Find out which database and what site code)
+    * Checks if region does not match NUTS2 code
+    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+  * If new MDB is selected
+    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+##### Checks performed when trying to export files
+  * If XML radio button is selected
+    * (TODO: PROCESS NOT CURRENTLY WORKING)
+  * If MS-Access radio button is selected
+    * (TODO: FINDOUT if validation process is executed)
