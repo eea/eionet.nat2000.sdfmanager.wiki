@@ -13,10 +13,10 @@
 
 ##### Checks performed by clicking on validate button when editing a site
   * Site compilation date check 
-    - Criteria: Checks if site compilation date is missing
-    - Fields: Site compilation date
-    - :white_check_mark:: Validation passed.
-    - :x: Error in site validation. 
+    * Checks if site compilation date is missing
+    * Fields: Site compilation date
+    * Validation passed
+    * Error in site validation
     
     * If site compilation is not missing, checks if compilation date is after update date
     * Result: 
