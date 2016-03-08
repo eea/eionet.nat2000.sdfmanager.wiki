@@ -171,18 +171,34 @@
   
 ##### Checks performed when trying to import files
   * If XML radio button is selected
-    * Checks if the file is an XML file
-    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+    * Checks if the file extension is an XML file
+      - ✔: Check passed
+      - ✘: Import stops immediately.
+    * Checks if any sites are already stored in database
+      - ✔: Check passed
+      - ✘: Import stops immediately.
   * If old MDB is selected
-    * Checks if any tables is missing from the selected database
-    * Checks if the specific site is missing from database (TODO: Find out which database and what site code)
-    * Checks if region does not match NUTS2 code
-    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+    * Checks if any sites are already stored in database 
+        - ✔: Check passed
+        - ✘: Logs already imported sites
+    * If single site is selected
+      * Checks if all tables are present in the selected ms-access database
+        - ✔: Check passed
+        - ✘: Import stops immediately.
+      * Checks if the specific site is present in destination database      
+        - ✔: Check passed
+        - ✘: Import stops immediately.   
   * If new MDB is selected
-    * Checks if any sites are already stored in database (TODO: CHECK IF WORKING)
+    * Checks if any sites are already stored in database
+      - ✔: Check passed
+      - ✘: Logs already imported sites    
     
 ##### Checks performed when trying to export files
   * If XML radio button is selected
-    * (TODO: PROCESS NOT CURRENTLY WORKING)
+    * Validates XML file with the selected dataflow schema
+      - ✔: Check passed
+      - ✘: Logs validation errors
   * If MS-Access radio button is selected
-    * (TODO: FINDOUT if validation process is executed)
+    * Validates each site in a similar way like if the user had clicked on the validate button in the SDF Editor.
+      - ✔: Check passed
+      - ✘: Error in site validation
