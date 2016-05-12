@@ -182,7 +182,7 @@
       - ✘: Import stops immediately.
   * If old MDB is selected
     * Checks if any sites are already stored in database 
-        - ✔: Check passed
+        - ✔: Check passed, tries to import each site
         - ✘: Logs already imported sites
     * If single site is selected
       * Checks if all tables are present in the selected ms-access database
@@ -190,7 +190,7 @@
         - ✘: Import stops immediately.
       * Checks if the specific site is present in destination database      
         - ✔: Check passed
-        - ✘: Import stops immediately.   
+        - ✘: Import stops immediately.
   * If new MDB is selected
     * Checks if any sites are already stored in database
       - ✔: Check passed
