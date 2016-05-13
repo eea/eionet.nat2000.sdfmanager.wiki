@@ -174,9 +174,6 @@
     * Checks if the file extension is an XML file
       - ✔: Check passed
       - ✘: Import stops immediately.
-    * Checks if all sites in database have a site code
-      - ✔: Check passed
-      - ✘: Import stops immediately.
     * Checks if any sites are already stored in database
       - ✔: Check passed, then tries to Import data from XML to database.
       - ✘: Import stops immediately.
